@@ -14,6 +14,9 @@ tasks.named('wrapper', Wrapper).configure {
     distributionType = Wrapper.DistributionType.BIN
 }
 
+System.setProperty('https.proxyHost', '127.0.0.1')
+System.setProperty('https.proxyPort', '7897')
+
 version = mod_version
 group = mod_group_id
 
