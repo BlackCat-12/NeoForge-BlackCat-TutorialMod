@@ -1,5 +1,5 @@
 ### Gradle ###
-.gradle
+.gradle/
 build/
 !gradle/wrapper/gradle-wrapper.jar
 !**/src/**/build/
@@ -11,7 +11,6 @@ build/
 *.ipr
 out/
 !**/src/**/out/
-
 .run/
 
 ### Eclipse ###
@@ -31,10 +30,32 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+Thumbs.db
+*.swp
+*~
 
 ### Minecraft Modding ###
 run/
 !**/src/**/run/
+
 **/src/generated/**/.cache/
 repo/
 !**/src/**/repo/
+
+logs/
+crash-reports/
+debug-reports/
+
+server.properties
+banned-players.json
+banned-ips.json
+ops.json
+whitelist.json
+usercache.json
+
+### Secrets (Optional) ###
+*.pfx
+*.key
+*.jks
+gradle.properties.local
+secrets.properties
